@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Major crawlers explicitly allowed
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+# Sitemap location (domain applied by set-domain.ps1)
+Sitemap: https://__DOMAIN__/sitemap.xml

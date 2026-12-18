@@ -1,0 +1,16 @@
+# 本地工具与构建产物，不进入仓库
+tools/
+*.zip
+*.exe
+
+# 本地预览/截图（不影响线上）
+preview.png
+mobile-view.png
+public-qrcode.png
+lan-qrcode.png
+og-source.html
+
+# 系统杂项
+Thumbs.db
+.DS_Store
+*.log

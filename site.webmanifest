@@ -1,0 +1,11 @@
+{
+  "name": "你好网页 · 在线打招呼小工具",
+  "short_name": "你好",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "zh-CN",
+  "description": "输入名字，一键生成「你好，某某！」的问候语。"
+}
