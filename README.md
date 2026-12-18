@@ -39,6 +39,34 @@
 
 ---
 
+## 永久线上地址（GitHub Pages）✅ 已部署
+
+**https://lucky188-lu.github.io/hello-web/**
+
+| 项 | 状态 |
+|---|---|
+| 仓库 | https://github.com/lucky188-lu/hello-web |
+| 分支/目录 | `main` / root（`.nojekyll` 已加，跳过 Jekyll） |
+| HTTPS | 已强制 |
+| 自定义 404 | 已生效（`custom_404: true`） |
+| 收录提交 | IndexNow 已提交（HTTP 202 Accepted） |
+| 特点 | 电脑关机、换网络都不影响；地址永久不变 |
+
+### 更新内容后如何发布
+
+```powershell
+git add -A
+git commit -m "update"
+git push
+# 等 30~60 秒 Pages 自动重建
+```
+
+> 注意：项目站点部署在 `/hello-web/` 子路径下，所以页面里的资源引用必须用**相对路径**
+> （`site.webmanifest`、`sitemap.xml`、`robots.txt`），不能用 `/xxx` 这种根路径，否则会 404。
+> 当前文件已按此修正，`canonical` 等绝对 URL 由 `set-domain.ps1` 带上子路径回填。
+
+---
+
 ## 手机用流量、任何地方都能打开（公网临时地址）
 
 ```powershell
