@@ -58,7 +58,7 @@ if (-not (Test-Path $keyFile)) {
 
 Write-Host "`n站点：$SiteUrl"
 Write-Host "Key ：$Key"
-Write-Host "Key 文件需可通过 https://$host_/$Key.txt 访问"
+Write-Host "Key 文件需可通过 $SiteUrl/$Key.txt 访问"
 
 if ($GenerateKeyOnly) {
   Write-Host "`n已按要求只生成 key。把 $Key.txt 部署上去后，再不带 -GenerateKeyOnly 运行本脚本。" -ForegroundColor Cyan
