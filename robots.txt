@@ -12,4 +12,4 @@ User-agent: Baiduspider
 Allow: /
 
 # Sitemap location (domain applied by set-domain.ps1)
-Sitemap: https://__DOMAIN__/sitemap.xml
+Sitemap: https://lucky188-lu.github.io/hello-web/sitemap.xml

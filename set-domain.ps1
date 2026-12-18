@@ -60,6 +60,9 @@ foreach ($file in $targets) {
   }
   else {
     $new = $content -replace 'https://__SITE_URL__', $SiteUrl
+    # 整段 https://__DOMAIN__ 用完整地址（含子路径，如 /hello-web）替换
+    $new = $new -replace 'https://__DOMAIN__', $SiteUrl
+    # 兜底：替换任何剩余的裸占位符
     $new = $new -replace '__DOMAIN__', $domain
     [System.IO.File]::WriteAllText($file.FullName, $new, (New-Object System.Text.UTF8Encoding($false)))
     Write-Output "  [done] $($file.Name): 替换 $($hits + $legacy) 处"
